@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WebWiz Solutions | Premium Software Agency — Pakistan & Global</title>
+<meta name="description" content="WebWiz Solutions builds high-performance web apps, mobile products, SaaS platforms, and AI-powered solutions for startups, SMEs, and enterprises worldwide.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="three-canvas"></canvas>
+<div class="bg-overlay"></div>
+<div class="cursor-outer"></div>
+<div class="cursor-inner"></div>
+<div class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></div>
+
+<div class="chat-bot" id="chatBot">
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-header"><div class="status"></div><div style="font-weight:600;font-size:0.9rem;">WebWiz Support</div></div>
+        <div class="chat-messages"><div class="msg">Hey there 👋 Questions about your project? Ask away.</div>
+                <div class="msg" style="margin-top:0.7rem;">Or grab a slot directly: <a href="contact.html" style="color:var(--red-light);text-decoration:underline;">Book a call →</a></div></div>
+        <div class="chat-input"><input type="text" placeholder="Type a message..."><button style="background:none;border:none;color:var(--red-light);cursor:pointer;"><i class="fas fa-paper-plane"></i></button></div>
+    </div>
+    <div class="chat-icon" id="chatIcon"><i class="fas fa-comment-dots"></i></div>
+</div>
+
+<div id="loader">
+    <div class="loader-content">
+        <img src="assets/logo.png" alt="WebWiz Solutions" class="loader-logo">
+        <div class="loader-bar-track"><div class="loader-bar"></div></div>
+    </div>
+</div>
+
+<nav id="navbar">
+    <div class="container">
+        <a href="index.html" class="logo-link"><img src="assets/logo.png" alt="WebWiz Solutions" class="logo-img"></a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li class="has-dropdown">
+                <a href="services.html">Services <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+                <div class="dropdown-menu">
+                    <a href="service-web.html"><i class="fas fa-globe"></i> Web Development</a>
+                    <a href="service-mobile.html"><i class="fas fa-mobile-alt"></i> Mobile App Development</a>
+                    <a href="service-saas.html"><i class="fas fa-cloud"></i> SaaS Development</a>
+                    <a href="service-ai.html"><i class="fas fa-brain"></i> AI Solutions</a>
+                    <a href="service-marketing.html"><i class="fas fa-chart-line"></i> Digital Marketing</a>
+                    <a href="service-branding.html"><i class="fas fa-paint-brush"></i> Branding &amp; Design</a>
+                    <a href="service-video.html"><i class="fas fa-video"></i> Video Editing</a>
+                    <div class="dropdown-divider"></div>
+                    <a href="services.html" class="dropdown-viewall">View All Services <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <a href="contact.html" class="btn btn-primary btn-sm">Get a Quote <i class="fas fa-arrow-up-right-from-square"></i></a>
+            <div class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></div>
+        </div>
+    </div>
+</nav>
+
+<main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-glow-container"><div class="hero-glow"></div></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge"><span>Pakistan &amp; Global</span> Premium Software Agency</div>
+                <h1>We Build Software<br><span class="gradient-text">That Moves Businesses Forward.</span></h1>
+                <p>From high-performance web applications and mobile products to enterprise SaaS platforms and AI-powered solutions, we help startups, SMEs, and growing enterprises turn ambitious ideas into scalable digital products that drive real business growth.</p>
+                <div class="hero-btns">
+                    <a href="contact.html" class="btn btn-primary">Start Your Project <i class="fas fa-arrow-right"></i></a>
+                    <a href="projects.html" class="btn btn-secondary">View Case Studies</a>
+                </div>
+                <p class="hero-note">Trusted by businesses across multiple industries worldwide.</p>
+                <div class="hero-stats">
+                    <div class="stat"><span class="stat-num" data-count="100" data-suffix="+">0+</span><span class="stat-label">Projects Delivered</span></div>
+                    <div class="stat"><span class="stat-num" data-count="98" data-suffix="%">0%</span><span class="stat-label">Client Satisfaction</span></div>
+                    <div class="stat"><span class="stat-num" data-count="15" data-suffix="+">0+</span><span class="stat-label">Countries Served</span></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator"><div class="mouse"><div class="wheel"></div></div></div>
+    </section>
+
+    <!-- WHY WEBWIZ -->
+    <section class="section-padding section-glow">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Why WebWiz</span>
+                <h2>Everything You Need To Build<br><span class="gradient-text">A Product That Scales.</span></h2>
+                <p style="color:var(--muted);margin-top:1rem;max-width:640px;margin-left:auto;margin-right:auto;line-height:1.8;">From strategy and design to development, deployment, and long-term growth — WebWiz becomes your technology partner, not just another service provider.</p>
+            </div>
+            <div class="grid-4">
+                <div class="info-card reveal-up">
+                    <span class="num">01</span>
+                    <h3>Built To Deliver, Not Delay</h3>
+                    <p>Milestone-driven roadmap with weekly progress reviews and predictable delivery timelines.<br><br><strong style="color:#fff;">97%</strong> On-Time Delivery · <strong style="color:#fff;">94%</strong> Retention</p>
+                </div>
+                <div class="info-card reveal-up">
+                    <span class="num">02</span>
+                    <h3>Enterprise-Grade Security</h3>
+                    <p>Every solution is built with industry best practices and rigorous testing standards.<br><br>OWASP-Compliant · Pen-Tested · Secure By Design</p>
+                </div>
+                <div class="info-card reveal-up">
+                    <span class="num">03</span>
+                    <h3>Trusted Across Global Markets</h3>
+                    <p>Organizations across multiple industries trust WebWiz to build reliable products at scale.<br><br>Pakistan · UAE · UK · USA · Saudi Arabia · Germany · Qatar</p>
+                </div>
+                <div class="info-card reveal-up">
+                    <span class="num">04</span>
+                    <h3>Proven Results, Real Impact</h3>
+                    <p><strong style="color:#fff;">100+</strong> Projects Delivered<br><strong style="color:#fff;">$12M+</strong> Client Revenue Generated<br><strong style="color:#fff;">&lt;24hrs</strong> Average Response Time</p>
+                </div>
+                <div class="info-card reveal-up">
+                    <span class="num">05</span>
+                    <h3>Faster Development With AI</h3>
+                    <p>Experienced engineers + modern AI-powered workflows accelerate delivery without compromising quality.<br><br>GPT-4 · Claude · GitHub Copilot</p>
+                </div>
+                <div class="info-card reveal-up">
+                    <span class="num">06</span>
+                    <h3>Dedicated Team, Direct Communication</h3>
+                    <p>A dedicated PM and senior technical lead on every project for clear, accountable communication.<br><br>One Team · One Slack Channel · Zero Silos</p>
+                </div>
+                <div class="info-card reveal-up">
+                    <span class="num">07</span>
+                    <h3>Support Beyond Launch</h3>
+                    <p>Continuous monitoring, maintenance, and optimization to keep your product secure and growing.<br><br>24/7 Monitoring · Proactive Support</p>
+                </div>
+                <div class="info-card reveal-up">
+                    <span class="num">08</span>
+                    <h3>Long-Term Partnership</h3>
+                    <p>We don't disappear after launch — we grow with you, one milestone at a time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACT STATS -->
+    <section class="section-padding section-glow" style="background:var(--bg2);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Impact At Scale</span>
+                <h2>Numbers That <span class="gradient-text">Speak For Themselves</span></h2>
+            </div>
+            <div class="grid-4">
+                <div class="stat-block reveal-up">
+                    <span class="stat-num" data-count="100" data-suffix="+">0+</span>
+                    <h4>Successful Projects Delivered</h4>
+                    <p>Helping startups, SMEs, and enterprises transform ideas into scalable digital products.</p>
+                </div>
+                <div class="stat-block reveal-up">
+                    <span class="stat-num" data-count="12" data-suffix="M+" data-prefix="$">$0M+</span>
+                    <h4>Revenue Generated For Clients</h4>
+                    <p>Building solutions that create measurable business impact and sustainable growth.</p>
+                </div>
+                <div class="stat-block reveal-up">
+                    <span class="stat-num" data-count="98" data-suffix="%">0%</span>
+                    <h4>Client Satisfaction Rate</h4>
+                    <p>Trusted by businesses that value quality, transparency, and results.</p>
+                </div>
+                <div class="stat-block reveal-up">
+                    <span class="stat-num" data-count="15" data-suffix="+">0+</span>
+                    <h4>Countries Served Worldwide</h4>
+                    <p>Delivering software across North America, Europe, the Middle East, and beyond.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section-padding section-glow">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">What We Build</span>
+                <h2>Services Engineered<br><span class="gradient-text">For Growth &amp; Scale</span></h2>
+                <p style="color:var(--muted);margin-top:1rem;max-width:640px;margin-left:auto;margin-right:auto;line-height:1.8;">From startup MVPs to enterprise-grade platforms, we build technology that helps businesses launch faster, operate smarter, and grow without limits.</p>
+            </div>
+            <div class="bento-grid">
+                <div class="bento-item item-large reveal-up">
+                    <span class="bento-number">01</span>
+                    <div class="service-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Web Development</h3>
+                    <p>Lightning-fast websites, custom web applications, and enterprise platforms designed for exceptional user experiences and long-term scalability.</p>
+                    <div class="tag-row"><span class="tag-pill">React</span><span class="tag-pill">Next.js</span><span class="tag-pill">Vue.js</span><span class="tag-pill">Laravel</span></div>
+                </div>
+                <div class="bento-item item-medium reveal-up">
+                    <span class="bento-number">02</span>
+                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Mobile App Development</h3>
+                    <p>Seamless mobile experiences for iOS and Android with a focus on usability and growth.</p>
+                    <div class="tag-row"><span class="tag-pill">Flutter</span><span class="tag-pill">React Native</span></div>
+                </div>
+                <div class="bento-item item-small reveal-up">
+                    <span class="bento-number">03</span>
+                    <div class="service-icon"><i class="fas fa-cloud"></i></div>
+                    <h3>SaaS Development</h3>
+                    <p>Secure architecture, subscription systems, and infrastructure built for rapid growth.</p>
+                </div>
+                <div class="bento-item item-medium reveal-up">
+                    <span class="bento-number">04</span>
+                    <div class="service-icon"><i class="fas fa-brain"></i></div>
+                    <h3>AI Solutions</h3>
+                    <p>Automate workflows, improve customer experiences, and unlock new opportunities with intelligent software.</p>
+                    <div class="tag-row"><span class="tag-pill">OpenAI</span><span class="tag-pill">LangChain</span></div>
+                </div>
+                <div class="bento-item item-small reveal-up">
+                    <span class="bento-number">05</span>
+                    <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Digital Growth &amp; Branding</h3>
+                    <p>SEO, branding, content strategy, and performance-driven marketing campaigns.</p>
+                </div>
+            </div>
+            <div style="text-align:center;margin-top:3rem;">
+                <a href="services.html" class="btn btn-secondary">Explore All Services <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section-padding section-glow" style="background:var(--bg2);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Process</span>
+                <h2>From Idea To Launch —<br><span class="gradient-text">Built With Clarity.</span></h2>
+                <p style="color:var(--muted);margin-top:1rem;max-width:620px;margin-left:auto;margin-right:auto;line-height:1.8;">A proven delivery framework refined through 100+ successful projects.</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-card reveal-up">
+                    <div class="process-num">01</div>
+                    <h3>Discovery &amp; Strategy</h3>
+                    <p>We dive deep into your goals, challenges, users, and vision to define a clear path forward.</p>
+                    <div class="process-outcome">Outcome: Scope, priorities & metrics aligned.</div>
+                </div>
+                <div class="process-card reveal-up">
+                    <div class="process-num">02</div>
+                    <h3>Planning &amp; Architecture</h3>
+                    <p>A detailed roadmap covering technical architecture, feature planning, and delivery milestones.</p>
+                    <div class="process-outcome">Outcome: A clear execution plan.</div>
+                </div>
+                <div class="process-card reveal-up">
+                    <div class="process-num">03</div>
+                    <h3>Design &amp; Validation</h3>
+                    <p>Intuitive user experiences and interactive prototypes to validate ideas before development starts.</p>
+                    <div class="process-outcome">Outcome: User-focused designs approved.</div>
+                </div>
+                <div class="process-card reveal-up">
+                    <div class="process-num">04</div>
+                    <h3>Development &amp; Iteration</h3>
+                    <p>Agile sprints with regular demos, progress updates, and continuous collaboration.</p>
+                    <div class="process-outcome">Outcome: Consistent progress & visibility.</div>
+                </div>
+                <div class="process-card reveal-up">
+                    <div class="process-num">05</div>
+                    <h3>Launch &amp; Scale</h3>
+                    <p>Deployment, optimization, monitoring, and ongoing support for long-term stability.</p>
+                    <div class="process-outcome">Outcome: A launch-ready product.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section-padding section-glow">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">What Our Clients Say</span>
+                <h2>Results That Clients <span class="gradient-text">Talk About</span></h2>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-item reveal-up">
+                    <div class="stars">★★★★★</div>
+                    <p>Working with WebWiz was one of the best decisions we made for our startup. Their team quickly understood our vision, improved our product strategy, and delivered a platform that exceeded our expectations.</p>
+                    <div class="client-meta"><strong>Michael Anderson</strong><span>Founder & CEO, FinTech Startup</span></div>
+                </div>
+                <div class="testimonial-item reveal-up">
+                    <div class="stars">★★★★★</div>
+                    <p>Unlike other agencies we've worked with, WebWiz focused on solving business problems rather than just writing code. Their transparency and technical expertise helped us launch faster and with complete confidence.</p>
+                    <div class="client-meta"><strong>Sarah Williams</strong><span>Operations Director, Healthcare Company</span></div>
+                </div>
+                <div class="testimonial-item reveal-up">
+                    <div class="stars">★★★★★</div>
+                    <p>Our SaaS platform was delivered on time, within budget, and with a level of quality that impressed both our team and investors.</p>
+                    <div class="client-meta"><strong>Daniel Roberts</strong><span>Co-Founder, SaaS Platform</span></div>
+                </div>
+                <div class="testimonial-item reveal-up">
+                    <div class="stars">★★★★★</div>
+                    <p>From UI/UX design to development and deployment, the entire process was smooth and well-organized. The team consistently delivered exceptional work.</p>
+                    <div class="client-meta"><strong>Ahmed Al Rashid</strong><span>Managing Director</span></div>
+                </div>
+            </div>
+            <div class="carousel-nav"><button id="prevReview"><i class="fas fa-chevron-left"></i></button><button id="nextReview"><i class="fas fa-chevron-right"></i></button></div>
+        </div>
+    </section>
+
+    <!-- CTA + FOOTER -->
+    <section id="contact" class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <div class="section-badge" style="margin-bottom:1.4rem;">Ready To Build Something Great?</div>
+                <h2>Your Next Product Starts With<br><span class="gradient-text">The Right Team.</span></h2>
+                <p>Whether you're launching a startup, building a SaaS platform, developing a mobile app, or exploring AI solutions — WebWiz helps turn ambitious ideas into scalable digital products.</p>
+                <div class="cta-guarantees reveal-up">
+                    <span><i class="fas fa-check"></i> Free 60-min strategy session</span>
+                    <span><i class="fas fa-check"></i> NDA available on first call</span>
+                    <span><i class="fas fa-check"></i> Fixed-price quotes in 48h</span>
+                    <span><i class="fas fa-check"></i> 90-day post-launch warranty</span>
+                </div>
+                <div style="display:flex;gap:1.1rem;justify-content:center;flex-wrap:wrap;margin:2rem 0 3rem;">
+                    <a href="contact.html" class="btn btn-primary"><i class="fas fa-calendar"></i> Book Your Free Session</a>
+                    <a href="https://wa.me/923000000000" target="_blank" rel="noopener" class="btn btn-secondary"><i class="fab fa-whatsapp"></i> Chat On WhatsApp</a>
+                </div>
+
+                <footer class="footer">
+                    <div class="container">
+                        <div class="footer-glass-box">
+                            <div class="footer-top-row">
+                                <div class="footer-brand">
+                                    <img src="assets/logo.png" alt="WebWiz Solutions" class="logo-img">
+                                    <p>Premium software development and digital transformation. We build technology that scales your business globally.</p>
+                                </div>
+                                <div class="footer-cta-box">
+                                    <h3>Let's start a project?</h3>
+                                    <a href="mailto:info@webwizsolutions.com" class="footer-email">info@webwizsolutions.com</a>
+                                </div>
+                            </div>
+                            <div class="footer-links-grid">
+                                <div class="link-group"><h5>Company</h5><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="projects.html">Projects</a></div>
+                                <div class="link-group"><h5>Services</h5><a href="services.html">Web Development</a><a href="services.html">Mobile Apps</a><a href="services.html">SaaS Development</a><a href="services.html">AI Solutions</a></div>
+                                <div class="link-group"><h5>Company</h5><a href="contact.html">Contact Us</a><a href="projects.html">Our Work</a><a href="about.html">Our Team</a></div>
+                                <div class="link-group"><h5>Connect</h5><div class="footer-social"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook-f"></i></a></div></div>
+                            </div>
+                            <div class="footer-bottom-row">
+                                <p>© 2026 WebWiz Solutions. All rights reserved.</p>
+                                <div class="legal"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

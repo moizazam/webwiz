@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Editing & Motion Graphics | WebWiz Solutions</title>
+<meta name="description" content="Social, promotional, and corporate video editing by WebWiz Solutions.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="three-canvas"></canvas>
+<div class="bg-overlay"></div>
+<div class="cursor-outer"></div>
+<div class="cursor-inner"></div>
+<div class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></div>
+
+<div class="chat-bot" id="chatBot">
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-header"><div class="status"></div><div style="font-weight:600;font-size:0.9rem;">WebWiz Support</div></div>
+        <div class="chat-messages"><div class="msg">Hey there — questions about this service? Ask away, or <a href="contact.html" style="color:var(--red-light);">book a call</a>.</div></div>
+        <div class="chat-input"><input type="text" placeholder="Type a message..."><button style="background:none;border:none;color:var(--red-light);cursor:pointer;"><i class="fas fa-paper-plane"></i></button></div>
+    </div>
+    <div class="chat-icon" id="chatIcon"><i class="fas fa-comment-dots"></i></div>
+</div>
+
+<div id="loader">
+    <div class="loader-content">
+        <img src="assets/logo.png" alt="WebWiz Solutions" class="loader-logo">
+        <div class="loader-bar-track"><div class="loader-bar"></div></div>
+    </div>
+</div>
+
+<nav id="navbar">
+    <div class="container">
+        <a href="index.html" class="logo-link"><img src="assets/logo.png" alt="WebWiz Solutions" class="logo-img"></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li class="has-dropdown">
+                <a href="services.html" class="active">Services <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+                <div class="dropdown-menu">
+                    <a href="service-web.html"><i class="fas fa-globe"></i> Web Development</a>
+                    <a href="service-mobile.html"><i class="fas fa-mobile-alt"></i> Mobile App Development</a>
+                    <a href="service-saas.html"><i class="fas fa-cloud"></i> SaaS Development</a>
+                    <a href="service-ai.html"><i class="fas fa-brain"></i> AI Solutions</a>
+                    <a href="service-marketing.html"><i class="fas fa-chart-line"></i> Digital Marketing</a>
+                    <a href="service-branding.html"><i class="fas fa-paint-brush"></i> Branding &amp; Design</a>
+                    <a href="service-video.html" class="active"><i class="fas fa-video"></i> Video Editing</a>
+                    <div class="dropdown-divider"></div>
+                    <a href="services.html" class="dropdown-viewall">View All Services <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <a href="contact.html" class="btn btn-primary btn-sm">Get a Quote <i class="fas fa-arrow-up-right-from-square"></i></a>
+            <div class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></div>
+        </div>
+    </div>
+</nav>
+
+<main>
+
+    <section class="page-hero section-glow" style="padding-bottom:3rem;">
+        <div class="hero-glow-container"><div class="hero-glow"></div></div>
+        <div class="container" style="position:relative;z-index:2;">
+            <div class="service-hero-crumb"><a href="services.html">Services</a> <i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> <span>Video Editing</span></div>
+            <span class="eyebrow"><i class="fas fa-video" style="margin-right:0.5rem;"></i>Video Editing & Motion Graphics</span>
+            <h1>Video Made For<br><span class="gradient-text">Where People Actually Watch It.</span></h1>
+            <p>A video edited for YouTube doesn't work on Instagram Reels, and a corporate explainer needs a different pace than a product ad. We edit specifically for the platform and goal — attention-grabbing cuts for social, clear pacing for explainers, and polish for anything client-facing.</p>
+            <div class="hero-btns" style="margin-top:1.5rem;">
+                <a href="contact.html" class="btn btn-primary">Start A Project <i class="fas fa-arrow-right"></i></a>
+                <a href="projects.html" class="btn btn-secondary">See Related Work</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="padding-top:2rem;">
+        <div class="container">
+            <div class="metric-strip"><div class="m"><b>300+</b><span>Videos produced</span></div><div class="m"><b>Millions</b><span>Total views generated</span></div><div class="m"><b>Fast</b><span>Turnaround times</span></div><div class="m"><b>98%</b><span>Client satisfaction</span></div></div>
+        </div>
+    </section>
+
+    <section class="section-padding section-glow">
+        <div class="container">
+            <div class="split-block reveal-up">
+                <div class="split-text">
+                    <span class="split-eyebrow">How We Approach It</span>
+                    <h2>Cut For The Platform,<br><span class="gradient-text">Not A Generic Format.</span></h2>
+                    <p>The first three seconds of a social clip need to earn attention immediately. A five-minute corporate video can afford a slower build. We plan pacing, captions, and aspect ratio around where the video will actually be watched — before editing even begins.</p>
+                    <div class="split-list">
+                        <div class="split-list-row"><i class="fas fa-check"></i><div><strong>Platform-specific edits</strong><span>Separate cuts for Reels, YouTube, and LinkedIn where needed.</span></div></div>
+                        <div class="split-list-row"><i class="fas fa-check"></i><div><strong>Caption & accessibility</strong><span>Burned-in captions for sound-off viewing, which is most social traffic.</span></div></div>
+                        <div class="split-list-row"><i class="fas fa-check"></i><div><strong>Brand-consistent motion</strong><span>Lower thirds, intros, and transitions that match your visual identity.</span></div></div>
+                    </div>
+                </div>
+                <div class="split-visual"><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=900&q=80" alt="Video Editing & Motion Graphics"></div>
+            </div>
+
+            <div class="split-block reverse reveal-up">
+                <div class="split-text">
+                    <span class="split-eyebrow">What We Deliver</span>
+                    <h2>From Raw Footage<br><span class="gradient-text">To Ready-To-Post.</span></h2>
+                    <p>Send us raw footage or a rough concept — we handle editing, color correction, sound design, and motion graphics, delivering files ready for each platform's exact specs so there's no back-and-forth over formatting.</p>
+                    <div class="split-list">
+                        <div class="split-list-row"><i class="fas fa-check"></i><div><strong>Editing & color correction</strong><span>Clean cuts, consistent color grading, and audio mixing.</span></div></div>
+                        <div class="split-list-row"><i class="fas fa-check"></i><div><strong>Motion graphics & animation</strong><span>Animated explainers, lower thirds, and data visualizations.</span></div></div>
+                        <div class="split-list-row"><i class="fas fa-check"></i><div><strong>Multi-format delivery</strong><span>Exported correctly for each platform's specs, no extra requests needed.</span></div></div>
+                    </div>
+                </div>
+                <div class="split-visual"><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=900&q=80" alt="Video Editing & Motion Graphics"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding section-glow" style="background:var(--bg2);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">What's Included</span>
+                <h2>Capabilities Covered<br><span class="gradient-text">Under This Service.</span></h2>
+            </div>
+            <div class="capability-row reveal-up">
+                <div class="cap"><i class="fas fa-film"></i><h4>Social Media Editing</h4><p>Short-form content built for Reels, TikTok, and YouTube Shorts.</p></div>
+                <div class="cap"><i class="fas fa-shapes"></i><h4>Motion Graphics</h4><p>Animated graphics that simplify data or explain a process clearly.</p></div>
+                <div class="cap"><i class="fas fa-bullhorn"></i><h4>Promotional Videos</h4><p>Product and service videos built around a clear call to action.</p></div>
+                <div class="cap"><i class="fas fa-building"></i><h4>Corporate Videos</h4><p>Internal comms, training, and brand storytelling content.</p></div>
+                <div class="cap"><i class="fas fa-cube"></i><h4>Product Demos</h4><p>Feature walkthroughs that make a product easy to understand fast.</p></div>
+                <div class="cap"><i class="fas fa-youtube"></i><h4>Long-Form YouTube Editing</h4><p>Full-length editing with pacing, chapters, and thumbnails.</p></div>
+            </div>
+
+            <div class="pull-quote reveal-up">
+                <p>"Most videos fail in the first three seconds, not the last. We spend as much time on the hook as we do on the whole rest of the edit."</p>
+                <span>— WebWiz Video Team</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding section-glow">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Explore More</span>
+                <h2>Related <span class="gradient-text">Services</span></h2>
+            </div>
+            <div class="related-service-strip reveal-up">
+                <a href="service-branding.html" class="related-card" style="display:block;">
+                    <i class="fas fa-paint-brush"></i>
+                    <h4>Branding & Design</h4>
+                    <p>Explore this service &rarr;</p>
+                </a>
+                <a href="service-marketing.html" class="related-card" style="display:block;">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Digital Marketing</h4>
+                    <p>Explore this service &rarr;</p>
+                </a>
+                <a href="service-web.html" class="related-card" style="display:block;">
+                    <i class="fas fa-globe"></i>
+                    <h4>Web Development</h4>
+                    <p>Explore this service &rarr;</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <div class="section-badge" style="margin-bottom:1.4rem;">Ready To Get Started?</div>
+                <h2>Let's Talk About Your<br><span class="gradient-text">Video Editing & Motion Graphics Project.</span></h2>
+                <p>Book a free strategy session — no pressure, no jargon, just a clear plan for what it would take.</p>
+                <div style="display:flex;gap:1.1rem;justify-content:center;flex-wrap:wrap;margin:2rem 0 3rem;">
+                    <a href="contact.html" class="btn btn-primary"><i class="fas fa-calendar"></i> Book Free Consultation</a>
+                    <a href="https://wa.me/923000000000" target="_blank" rel="noopener" class="btn btn-secondary"><i class="fab fa-whatsapp"></i> Chat On WhatsApp</a>
+                </div>
+
+                <footer class="footer">
+        <div class="container">
+            <div class="footer-glass-box">
+                <div class="footer-top-row">
+                    <div class="footer-brand">
+                        <img src="assets/logo.png" alt="WebWiz Solutions" class="logo-img">
+                        <p>Premium software development and digital transformation. We build technology that scales your business globally.</p>
+                    </div>
+                    <div class="footer-cta-box">
+                        <h3>Let's start a project?</h3>
+                        <a href="mailto:info@webwizsolutions.com" class="footer-email">info@webwizsolutions.com</a>
+                    </div>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="link-group"><h5>Company</h5><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="projects.html">Projects</a></div>
+                    <div class="link-group"><h5>Services</h5><a href="service-web.html">Web Development</a><a href="service-mobile.html">Mobile Apps</a><a href="service-saas.html">SaaS Development</a><a href="service-ai.html">AI Solutions</a></div>
+                    <div class="link-group"><h5>Company</h5><a href="contact.html">Contact Us</a><a href="projects.html">Our Work</a><a href="about.html">Our Team</a></div>
+                    <div class="link-group"><h5>Connect</h5><div class="footer-social"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook-f"></i></a></div></div>
+                </div>
+                <div class="footer-bottom-row">
+                    <p>&copy; 2026 WebWiz Solutions. All rights reserved.</p>
+                    <div class="legal"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

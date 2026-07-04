@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | WebWiz Solutions</title>
+<meta name="description" content="Case studies from WebWiz Solutions — web platforms, mobile apps, SaaS products, and AI tools delivered for real clients.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="three-canvas"></canvas>
+<div class="bg-overlay"></div>
+<div class="cursor-outer"></div>
+<div class="cursor-inner"></div>
+<div class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></div>
+
+<div class="chat-bot" id="chatBot">
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-header"><div class="status"></div><div style="font-weight:600;font-size:0.9rem;">WebWiz Support</div></div>
+        <div class="chat-messages"><div class="msg">Curious how we'd approach your project? Ask here or <a href="contact.html" style="color:var(--red-light);">book a call</a>.</div></div>
+        <div class="chat-input"><input type="text" placeholder="Type a message..."><button style="background:none;border:none;color:var(--red-light);cursor:pointer;"><i class="fas fa-paper-plane"></i></button></div>
+    </div>
+    <div class="chat-icon" id="chatIcon"><i class="fas fa-comment-dots"></i></div>
+</div>
+
+<div id="loader">
+    <div class="loader-content">
+        <img src="assets/logo.png" alt="WebWiz Solutions" class="loader-logo">
+        <div class="loader-bar-track"><div class="loader-bar"></div></div>
+    </div>
+</div>
+
+<nav id="navbar">
+    <div class="container">
+        <a href="index.html" class="logo-link"><img src="assets/logo.png" alt="WebWiz Solutions" class="logo-img"></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li class="has-dropdown">
+                <a href="services.html">Services <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+                <div class="dropdown-menu">
+                    <a href="service-web.html"><i class="fas fa-globe"></i> Web Development</a>
+                    <a href="service-mobile.html"><i class="fas fa-mobile-alt"></i> Mobile App Development</a>
+                    <a href="service-saas.html"><i class="fas fa-cloud"></i> SaaS Development</a>
+                    <a href="service-ai.html"><i class="fas fa-brain"></i> AI Solutions</a>
+                    <a href="service-marketing.html"><i class="fas fa-chart-line"></i> Digital Marketing</a>
+                    <a href="service-branding.html"><i class="fas fa-paint-brush"></i> Branding &amp; Design</a>
+                    <a href="service-video.html"><i class="fas fa-video"></i> Video Editing</a>
+                    <div class="dropdown-divider"></div>
+                    <a href="services.html" class="dropdown-viewall">View All Services <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <a href="contact.html" class="btn btn-primary btn-sm">Get a Quote <i class="fas fa-arrow-up-right-from-square"></i></a>
+            <div class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></div>
+        </div>
+    </div>
+</nav>
+
+<main>
+
+    <section class="page-hero section-glow">
+        <div class="hero-glow-container"><div class="hero-glow"></div></div>
+        <div class="container" style="position:relative;z-index:2;">
+            <span class="eyebrow">Case Studies</span>
+            <h1>Products We've Helped<br><span class="gradient-text">Build, Launch &amp; Scale.</span></h1>
+            <p>A look at the problems we were asked to solve, what we built, and the measurable result — across fintech, healthcare, e-commerce, and more.</p>
+        </div>
+    </section>
+
+    <!-- FEATURED CASE STUDY -->
+    <section class="section-padding" style="padding-top:1rem;">
+        <div class="container">
+            <div class="featured-case reveal-up">
+                <div class="featured-case-img"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=80" alt="FinTrack Pro"></div>
+                <div class="featured-case-body">
+                    <span class="tag">Featured &middot; SaaS &middot; Fintech</span>
+                    <h3>FinTrack Pro</h3>
+                    <p>A finance team was managing transaction reconciliation manually across three spreadsheets. We built a multi-tenant SaaS platform with automated reconciliation, real-time reporting, and Stripe-based billing — replacing a two-day-a-week manual process with a same-day automated one.</p>
+                    <div class="featured-case-metrics">
+                        <div><b>500K+</b><span>Transactions / day</span></div>
+                        <div><b>99.9%</b><span>Platform uptime</span></div>
+                        <div><b>16hrs</b><span>Saved per week</span></div>
+                    </div>
+                    <a href="contact.html" class="btn btn-secondary" style="align-self:flex-start;">Discuss A Similar Project <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FILTERABLE GRID -->
+    <section class="section-padding section-glow" style="background:var(--bg2);padding-top:2rem;">
+        <div class="container">
+            <div class="section-header" style="margin-bottom:2.5rem;">
+                <span class="section-badge">Full Portfolio</span>
+                <h2>Browse By <span class="gradient-text">Category</span></h2>
+            </div>
+
+            <div class="filter-row">
+                <button class="filter-chip active" data-filter="all">All Projects</button>
+                <button class="filter-chip" data-filter="web">Web</button>
+                <button class="filter-chip" data-filter="mobile">Mobile</button>
+                <button class="filter-chip" data-filter="saas">SaaS</button>
+                <button class="filter-chip" data-filter="ai">AI</button>
+            </div>
+
+            <div class="case-grid">
+
+                <div class="case-card reveal-up" data-category="saas">
+                    <div class="case-thumb"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&q=80" alt="FinTrack Pro"><span class="cat-tag">SaaS · Fintech</span></div>
+                    <div class="case-body">
+                        <h3>FinTrack Pro</h3>
+                        <p>Multi-tenant reconciliation platform with automated reporting and Stripe billing.</p>
+                        <div class="case-meta"><div><span>Volume</span><b>500K+/day</b></div><div><span>Uptime</span><b>99.9%</b></div></div>
+                    </div>
+                </div>
+
+                <div class="case-card reveal-up" data-category="mobile">
+                    <div class="case-thumb"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=700&q=80" alt="MediConnect"><span class="cat-tag">Mobile · Healthcare</span></div>
+                    <div class="case-body">
+                        <h3>MediConnect</h3>
+                        <p>Patient-doctor scheduling and messaging app built with Flutter and Firebase.</p>
+                        <div class="case-meta"><div><span>Rating</span><b>4.8★</b></div><div><span>Platform</span><b>iOS/Android</b></div></div>
+                    </div>
+                </div>
+
+                <div class="case-card reveal-up" data-category="ai">
+                    <div class="case-thumb"><img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=700&q=80" alt="AiSight"><span class="cat-tag">AI · Manufacturing</span></div>
+                    <div class="case-body">
+                        <h3>AiSight</h3>
+                        <p>Computer vision defect-detection system for a manufacturing production line.</p>
+                        <div class="case-meta"><div><span>Defect drop</span><b>73%</b></div><div><span>Type</span><b>Computer Vision</b></div></div>
+                    </div>
+                </div>
+
+                <div class="case-card reveal-up" data-category="web">
+                    <div class="case-thumb"><img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=700&q=80" alt="ShopSphere"><span class="cat-tag">Web · E-Commerce</span></div>
+                    <div class="case-body">
+                        <h3>ShopSphere</h3>
+                        <p>Enterprise e-commerce platform rebuilt for speed and catalog scale.</p>
+                        <div class="case-meta"><div><span>Catalog</span><b>2M+ SKUs</b></div><div><span>Uptime</span><b>99.9%</b></div></div>
+                    </div>
+                </div>
+
+                <div class="case-card reveal-up" data-category="saas">
+                    <div class="case-thumb"><img src="https://images.unsplash.com/photo-1580894742597-87bc8789db3d?w=700&q=80" alt="EduLeap"><span class="cat-tag">SaaS · EdTech</span></div>
+                    <div class="case-body">
+                        <h3>EduLeap</h3>
+                        <p>Learning management SaaS supporting cohort-based courses at scale.</p>
+                        <div class="case-meta"><div><span>Students</span><b>50K+</b></div><div><span>Countries</span><b>12</b></div></div>
+                    </div>
+                </div>
+
+                <div class="case-card reveal-up" data-category="mobile">
+                    <div class="case-thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700&q=80" alt="LogiFlow"><span class="cat-tag">Mobile · Logistics</span></div>
+                    <div class="case-body">
+                        <h3>LogiFlow</h3>
+                        <p>Real-time fleet tracking and delivery management for a logistics operator.</p>
+                        <div class="case-meta"><div><span>Fleet size</span><b>200+</b></div><div><span>Type</span><b>React Native</b></div></div>
+                    </div>
+                </div>
+
+                <div class="case-card reveal-up" data-category="saas">
+                    <div class="case-thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=700&q=80" alt="PropVault"><span class="cat-tag">SaaS · PropTech</span></div>
+                    <div class="case-body">
+                        <h3>PropVault</h3>
+                        <p>Property management platform with tenant portals and maintenance tracking.</p>
+                        <div class="case-meta"><div><span>Units managed</span><b>3,200+</b></div><div><span>Type</span><b>Multi-tenant</b></div></div>
+                    </div>
+                </div>
+
+                <div class="case-card reveal-up" data-category="ai">
+                    <div class="case-thumb"><img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=700&q=80" alt="BrandForge"><span class="cat-tag">AI · Automation</span></div>
+                    <div class="case-body">
+                        <h3>BrandForge</h3>
+                        <p>AI content and asset generation tool built for an internal marketing team.</p>
+                        <div class="case-meta"><div><span>Time saved</span><b>11hrs/wk</b></div><div><span>Type</span><b>LLM-powered</b></div></div>
+                    </div>
+                </div>
+
+                <div class="case-card reveal-up" data-category="web">
+                    <div class="case-thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700&q=80" alt="Community Platform"><span class="cat-tag">Web · Nonprofit</span></div>
+                    <div class="case-body">
+                        <h3>Community Platform Rebuild</h3>
+                        <p>A donor-facing website rebuilt for speed, accessibility, and mobile conversions.</p>
+                        <div class="case-meta"><div><span>Load time</span><b>&lt;1.8s</b></div><div><span>Mobile traffic</span><b>68%</b></div></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- APPROACH / RESULTS STRIP -->
+    <section class="section-padding section-glow">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Across Every Project</span>
+                <h2>What Stays Consistent</h2>
+            </div>
+            <div class="approach-strip">
+                <div class="a"><b>100+</b><span>Projects delivered</span></div>
+                <div class="a"><b>97%</b><span>On-time delivery</span></div>
+                <div class="a"><b>94%</b><span>Client retention</span></div>
+                <div class="a"><b>15+</b><span>Countries served</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <div class="section-badge" style="margin-bottom:1.4rem;">Have A Project In Mind?</div>
+                <h2>Let's Build Your<br><span class="gradient-text">Next Case Study.</span></h2>
+                <p>Tell us what you're working on — we'll tell you honestly whether it's a fit and what it would take.</p>
+                <div style="display:flex;gap:1.1rem;justify-content:center;flex-wrap:wrap;margin:2rem 0 3rem;">
+                    <a href="contact.html" class="btn btn-primary"><i class="fas fa-calendar"></i> Start Your Project</a>
+                    <a href="https://wa.me/923000000000" target="_blank" rel="noopener" class="btn btn-secondary"><i class="fab fa-whatsapp"></i> Chat On WhatsApp</a>
+                </div>
+
+                <footer class="footer">
+                    <div class="container">
+                        <div class="footer-glass-box">
+                            <div class="footer-top-row">
+                                <div class="footer-brand">
+                                    <img src="assets/logo.png" alt="WebWiz Solutions" class="logo-img">
+                                    <p>Premium software development and digital transformation. We build technology that scales your business globally.</p>
+                                </div>
+                                <div class="footer-cta-box">
+                                    <h3>Let's start a project?</h3>
+                                    <a href="mailto:info@webwizsolutions.com" class="footer-email">info@webwizsolutions.com</a>
+                                </div>
+                            </div>
+                            <div class="footer-links-grid">
+                                <div class="link-group"><h5>Company</h5><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="projects.html">Projects</a></div>
+                                <div class="link-group"><h5>Services</h5><a href="service-web.html">Web Development</a><a href="service-mobile.html">Mobile Apps</a><a href="service-saas.html">SaaS Development</a><a href="service-ai.html">AI Solutions</a></div>
+                                <div class="link-group"><h5>Company</h5><a href="contact.html">Contact Us</a><a href="projects.html">Our Work</a><a href="about.html">Our Team</a></div>
+                                <div class="link-group"><h5>Connect</h5><div class="footer-social"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook-f"></i></a></div></div>
+                            </div>
+                            <div class="footer-bottom-row">
+                                <p>© 2026 WebWiz Solutions. All rights reserved.</p>
+                                <div class="legal"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

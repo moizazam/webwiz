@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | WebWiz Solutions</title>
+<meta name="description" content="Book a free strategy session with WebWiz Solutions. Let's discuss your idea and create something exceptional together.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="three-canvas"></canvas>
+<div class="bg-overlay"></div>
+<div class="cursor-outer"></div>
+<div class="cursor-inner"></div>
+<div class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></div>
+
+<div class="chat-bot" id="chatBot">
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-header"><div class="status"></div><div style="font-weight:600;font-size:0.9rem;">WebWiz Support</div></div>
+        <div class="chat-messages"><div class="msg">Hey there 👋 Questions about your project? Ask away.</div>
+                <div class="msg" style="margin-top:0.7rem;">Or grab a slot directly: <a href="contact.html" style="color:var(--red-light);text-decoration:underline;">Book a call →</a></div></div>
+        <div class="chat-input"><input type="text" placeholder="Type a message..."><button style="background:none;border:none;color:var(--red-light);cursor:pointer;"><i class="fas fa-paper-plane"></i></button></div>
+    </div>
+    <div class="chat-icon" id="chatIcon"><i class="fas fa-comment-dots"></i></div>
+</div>
+
+<div id="loader">
+    <div class="loader-content">
+        <img src="assets/logo.png" alt="WebWiz Solutions" class="loader-logo">
+        <div class="loader-bar-track"><div class="loader-bar"></div></div>
+    </div>
+</div>
+
+<nav id="navbar">
+    <div class="container">
+        <a href="index.html" class="logo-link"><img src="assets/logo.png" alt="WebWiz Solutions" class="logo-img"></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li class="has-dropdown">
+                <a href="services.html">Services <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+                <div class="dropdown-menu">
+                    <a href="service-web.html"><i class="fas fa-globe"></i> Web Development</a>
+                    <a href="service-mobile.html"><i class="fas fa-mobile-alt"></i> Mobile App Development</a>
+                    <a href="service-saas.html"><i class="fas fa-cloud"></i> SaaS Development</a>
+                    <a href="service-ai.html"><i class="fas fa-brain"></i> AI Solutions</a>
+                    <a href="service-marketing.html"><i class="fas fa-chart-line"></i> Digital Marketing</a>
+                    <a href="service-branding.html"><i class="fas fa-paint-brush"></i> Branding &amp; Design</a>
+                    <a href="service-video.html"><i class="fas fa-video"></i> Video Editing</a>
+                    <div class="dropdown-divider"></div>
+                    <a href="services.html" class="dropdown-viewall">View All Services <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <a href="contact.html" class="btn btn-primary btn-sm">Get a Quote <i class="fas fa-arrow-up-right-from-square"></i></a>
+            <div class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></div>
+        </div>
+    </div>
+</nav>
+
+<main>
+
+    <section class="page-hero section-glow">
+        <div class="hero-glow-container"><div class="hero-glow"></div></div>
+        <div class="container" style="position:relative;z-index:2;">
+            <span class="eyebrow">Ready To Build Something Great?</span>
+            <h1>Your Next Product Starts<br><span class="gradient-text">With The Right Team.</span></h1>
+            <p>No sales pressure. No technical jargon. Just practical advice, honest feedback, and a clear roadmap tailored to your goals.</p>
+        </div>
+    </section>
+
+    <section class="section-padding section-glow" style="padding-top:2rem;">
+        <div class="container">
+            <div class="contact-wrap">
+
+                <div class="reveal-up">
+                    <div class="contact-info-card">
+                        <h3>What You Get</h3>
+                        <ul class="check-list" style="grid-template-columns:1fr;gap:0.9rem;">
+                            <li><i class="fas fa-check-circle"></i> Free 60-Minute Strategy Consultation</li>
+                            <li><i class="fas fa-check-circle"></i> Expert Technical & Product Guidance</li>
+                            <li><i class="fas fa-check-circle"></i> Clear Project Roadmap & Recommendations</li>
+                            <li><i class="fas fa-check-circle"></i> NDA Available On First Call</li>
+                            <li><i class="fas fa-check-circle"></i> Fixed-Price Proposal Within 48 Hours</li>
+                            <li><i class="fas fa-check-circle"></i> 90-Day Post-Launch Warranty</li>
+                            <li><i class="fas fa-check-circle"></i> Dedicated Project Team</li>
+                            <li><i class="fas fa-check-circle"></i> Average Response Time Under 4 Hours</li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <h3>Get In Touch</h3>
+                        <div class="contact-row">
+                            <i class="fas fa-envelope"></i>
+                            <div><strong>Email</strong><br><span><a href="mailto:info@webwizsolutions.com" style="color:var(--muted);">info@webwizsolutions.com</a></span></div>
+                        </div>
+                        <div class="contact-row">
+                            <i class="fab fa-whatsapp"></i>
+                            <div><strong>WhatsApp</strong><br><span><a href="https://wa.me/923000000000" target="_blank" rel="noopener" style="color:var(--muted);">+92 300 0000000</a></span></div>
+                        </div>
+                        <div class="contact-row">
+                            <i class="fas fa-globe"></i>
+                            <div><strong>Serving</strong><br><span>Pakistan · UAE · UK · USA · Saudi Arabia · Germany · Qatar</span></div>
+                        </div>
+                        <div class="contact-row">
+                            <i class="fas fa-clock"></i>
+                            <div><strong>Response Time</strong><br><span>Under 4 hours, average</span></div>
+                        </div>
+                    </div>
+
+                    <div style="display:flex;gap:1rem;margin-top:0.5rem;">
+                        <a href="https://wa.me/923000000000" target="_blank" rel="noopener" class="btn btn-primary" style="flex:1;justify-content:center;"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+                        <a href="mailto:info@webwizsolutions.com" class="btn btn-secondary" style="flex:1;justify-content:center;"><i class="fas fa-envelope"></i> Email Us</a>
+                    </div>
+                </div>
+
+                <div class="contact-form reveal-up">
+                    <h3 style="font-family:var(--font-head);font-size:1.3rem;margin-bottom:1.6rem;">Book Your Free Strategy Session</h3>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group"><label>Full Name</label><input type="text" placeholder="Your name" required></div>
+                            <div class="form-group"><label>Email Address</label><input type="email" placeholder="you@company.com" required></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group"><label>Company Name</label><input type="text" placeholder="Your company (optional)"></div>
+                            <div class="form-group"><label>Phone / WhatsApp</label><input type="tel" placeholder="+92 300 0000000"></div>
+                        </div>
+                        <div class="form-group">
+                            <label>Service You Need</label>
+                            <select required>
+                                <option value="">Select a service</option>
+                                <option>Web Development</option>
+                                <option>Mobile App Development</option>
+                                <option>SaaS Development</option>
+                                <option>AI Solutions</option>
+                                <option>Digital Marketing</option>
+                                <option>Graphic Design & Branding</option>
+                                <option>Video Editing & Motion Graphics</option>
+                                <option>Not Sure Yet</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Tell Us About Your Project</label>
+                            <textarea placeholder="Share your idea, goals, timeline, or challenges..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                            <i class="fas fa-paper-plane"></i> Book Free Strategy Session
+                        </button>
+                        <p style="font-size:0.8rem;color:var(--muted);margin-top:1rem;text-align:center;">We'll respond within 4 hours. No spam, ever.</p>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding section-glow" style="background:var(--bg2);">
+        <div class="container" style="text-align:center;">
+            <span class="section-badge">Trusted Worldwide</span>
+            <p style="color:var(--muted);max-width:600px;margin:1rem auto 0;line-height:1.8;">Trusted by startups, growing businesses, and enterprise teams across 15+ countries worldwide. Let's discuss your idea and explore the fastest path to bringing it to life.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-glass-box">
+                <div class="footer-top-row">
+                    <div class="footer-brand">
+                        <img src="assets/logo.png" alt="WebWiz Solutions" class="logo-img">
+                        <p>Premium software development and digital transformation. We build technology that scales your business globally.</p>
+                    </div>
+                    <div class="footer-cta-box">
+                        <h3>Let's start a project?</h3>
+                        <a href="mailto:info@webwizsolutions.com" class="footer-email">info@webwizsolutions.com</a>
+                    </div>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="link-group"><h5>Company</h5><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="projects.html">Projects</a></div>
+                    <div class="link-group"><h5>Services</h5><a href="service-web.html">Web Development</a><a href="service-mobile.html">Mobile Apps</a><a href="service-saas.html">SaaS Development</a><a href="service-ai.html">AI Solutions</a></div>
+                    <div class="link-group"><h5>Company</h5><a href="contact.html">Contact Us</a><a href="projects.html">Our Work</a><a href="about.html">Our Team</a></div>
+                    <div class="link-group"><h5>Connect</h5><div class="footer-social"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook-f"></i></a></div></div>
+                </div>
+                <div class="footer-bottom-row">
+                    <p>© 2026 WebWiz Solutions. All rights reserved.</p>
+                    <div class="legal"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

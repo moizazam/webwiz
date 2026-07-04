@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobile App Development | WebWiz Solutions</title>
+<meta name="description" content="iOS and Android apps built by WebWiz Solutions using Flutter and React Native.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="three-canvas"></canvas>
+<div class="bg-overlay"></div>
+<div class="cursor-outer"></div>
+<div class="cursor-inner"></div>
+<div class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></div>
+
+<div class="chat-bot" id="chatBot">
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-header"><div class="status"></div><div style="font-weight:600;font-size:0.9rem;">WebWiz Support</div></div>
+        <div class="chat-messages"><div class="msg">Hey there — questions about this service? Ask away, or <a href="contact.html" style="color:var(--red-light);">book a call</a>.</div></div>
+        <div class="chat-input"><input type="text" placeholder="Type a message..."><button style="background:none;border:none;color:var(--red-light);cursor:pointer;"><i class="fas fa-paper-plane"></i></button></div>
+    </div>
+    <div class="chat-icon" id="chatIcon"><i class="fas fa-comment-dots"></i></div>
+</div>
+
+<div id="loader">
+    <div class="loader-content">
+        <img src="assets/logo.png" alt="WebWiz Solutions" class="loader-logo">
+        <div class="loader-bar-track"><div class="loader-bar"></div></div>
+    </div>
+</div>
+
+<nav id="navbar">
+    <div class="container">
+        <a href="index.html" class="logo-link"><img src="assets/logo.png" alt="WebWiz Solutions" class="logo-img"></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li class="has-dropdown">
+                <a href="services.html" class="active">Services <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+                <div class="dropdown-menu">
+                    <a href="service-web.html"><i class="fas fa-globe"></i> Web Development</a>
+                    <a href="service-mobile.html" class="active"><i class="fas fa-mobile-alt"></i> Mobile App Development</a>
+                    <a href="service-saas.html"><i class="fas fa-cloud"></i> SaaS Development</a>
+                    <a href="service-ai.html"><i class="fas fa-brain"></i> AI Solutions</a>
+                    <a href="service-marketing.html"><i class="fas fa-chart-line"></i> Digital Marketing</a>
+                    <a href="service-branding.html"><i class="fas fa-paint-brush"></i> Branding &amp; Design</a>
+                    <a href="service-video.html"><i class="fas fa-video"></i> Video Editing</a>
+                    <div class="dropdown-divider"></div>
+                    <a href="services.html" class="dropdown-viewall">View All Services <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <a href="contact.html" class="btn btn-primary btn-sm">Get a Quote <i class="fas fa-arrow-up-right-from-square"></i></a>
+            <div class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></div>
+        </div>
+    </div>
+</nav>
+
+<main>
+
+    <section class="page-hero section-glow" style="padding-bottom:3rem;">
+        <div class="hero-glow-container"><div class="hero-glow"></div></div>
+        <div class="container" style="position:relative;z-index:2;">
+            <div class="service-hero-crumb"><a href="services.html">Services</a> <i class="fas fa-chevron-right" style="font-size:0.65rem;"></i> <span>Mobile App Development</span></div>
+            <span class="eyebrow"><i class="fas fa-mobile-alt" style="margin-right:0.5rem;"></i>Mobile App Development</span>
+            <h1>Mobile Apps People<br><span class="gradient-text">Actually Keep On Their Phone.</span></h1>
+            <p>Most apps get deleted within a week. We build for the second week — focusing on load speed, offline reliability, and the small interaction details that make an app feel worth keeping. From customer-facing apps to internal field tools, we handle design, development, and store submission end to end.</p>
+            <div class="hero-btns" style="margin-top:1.5rem;">
+                <a href="contact.html" class="btn btn-primary">Start A Project <i class="fas fa-arrow-right"></i></a>
+                <a href="projects.html" class="btn btn-secondary">See Related Work</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="padding-top:2rem;">
+        <div class="container">
+            <div class="metric-strip"><div class="m"><b>50+</b><span>Apps shipped</span></div><div class="m"><b>4.8★</b><span>Average store rating</span></div><div class="m"><b>99.9%</b><span>Backend uptime</span></div><div class="m"><b>98%</b><span>Client satisfaction</span></div></div>
+        </div>
+    </section>
+
+    <section class="section-padding section-glow">
+        <div class="container">
+            <div class="split-block reveal-up">
+                <div class="split-text">
+                    <span class="split-eyebrow">How We Approach It</span>
+                    <h2>One Codebase.<br><span class="gradient-text">Native-Level Feel.</span></h2>
+                    <p>Using Flutter or React Native, we build apps that run on both iOS and Android from a single codebase — cutting development time without cutting corners on responsiveness or platform-specific conventions like gestures, navigation patterns, and permissions handling.</p>
+                    <div class="split-list">
+                        <div class="split-list-row"><i class="fas fa-check"></i><div><strong>Cross-platform architecture</strong><span>One codebase, tested separately on both operating systems.</span></div></div>
+                        <div class="split-list-row"><i class="fas fa-check"></i><div><strong>Offline-first where it matters</strong><span>Local storage and sync logic so the app works without a signal.</span></div></div>
+                        <div class="split-list-row"><i class="fas fa-check"></i><div><strong>Store-ready from the start</strong><span>App Store and Google Play guidelines built into the design phase.</span></div></div>
+                    </div>
+                </div>
+                <div class="split-visual"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=900&q=80" alt="Mobile App Development"></div>
+            </div>
+
+            <div class="split-block reverse reveal-up">
+                <div class="split-text">
+                    <span class="split-eyebrow">Behind The App</span>
+                    <h2>A Backend That<br><span class="gradient-text">Doesn't Fall Over At Scale.</span></h2>
+                    <p>The app is only as good as what powers it. We build secure APIs, real-time databases, and authentication systems designed to handle growth from your first hundred users to your hundred-thousandth, with monitoring in place so we catch problems before your users do.</p>
+                    <div class="split-list">
+                        <div class="split-list-row"><i class="fas fa-check"></i><div><strong>Push notifications</strong><span>Segmented, timely, and not annoying — tuned for actual engagement.</span></div></div>
+                        <div class="split-list-row"><i class="fas fa-check"></i><div><strong>Payments & subscriptions</strong><span>In-app purchases, Stripe, and regional payment gateways.</span></div></div>
+                        <div class="split-list-row"><i class="fas fa-check"></i><div><strong>Post-launch monitoring</strong><span>Crash reporting and performance tracking from day one.</span></div></div>
+                    </div>
+                </div>
+                <div class="split-visual"><img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=900&q=80" alt="Mobile App Development"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding section-glow" style="background:var(--bg2);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">What's Included</span>
+                <h2>Capabilities Covered<br><span class="gradient-text">Under This Service.</span></h2>
+            </div>
+            <div class="capability-row reveal-up">
+                <div class="cap"><i class="fas fa-layer-group"></i><h4>Cross-Platform Builds</h4><p>Flutter & React Native development for iOS and Android from one codebase.</p></div>
+                <div class="cap"><i class="fas fa-bell"></i><h4>Push & In-App Messaging</h4><p>Notification systems that drive re-engagement without spamming users.</p></div>
+                <div class="cap"><i class="fas fa-map-location-dot"></i><h4>Maps & Location Services</h4><p>Real-time tracking, geofencing, and delivery/logistics features.</p></div>
+                <div class="cap"><i class="fas fa-credit-card"></i><h4>Payments & Billing</h4><p>Secure in-app purchases, subscriptions, and regional gateways.</p></div>
+                <div class="cap"><i class="fas fa-shield-halved"></i><h4>App Security</h4><p>Secure storage, encrypted API calls, and biometric authentication.</p></div>
+                <div class="cap"><i class="fas fa-arrow-up-right-dots"></i><h4>Store Submission</h4><p>Full App Store and Google Play submission and review handling.</p></div>
+            </div>
+
+            <div class="pull-quote reveal-up">
+                <p>"An app doesn't need every feature you can think of. It needs the three or four that solve a real problem — done extremely well."</p>
+                <span>— WebWiz Mobile Team</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding section-glow">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Explore More</span>
+                <h2>Related <span class="gradient-text">Services</span></h2>
+            </div>
+            <div class="related-service-strip reveal-up">
+                <a href="service-web.html" class="related-card" style="display:block;">
+                    <i class="fas fa-globe"></i>
+                    <h4>Web Development</h4>
+                    <p>Explore this service &rarr;</p>
+                </a>
+                <a href="service-saas.html" class="related-card" style="display:block;">
+                    <i class="fas fa-cloud"></i>
+                    <h4>SaaS Development</h4>
+                    <p>Explore this service &rarr;</p>
+                </a>
+                <a href="service-ai.html" class="related-card" style="display:block;">
+                    <i class="fas fa-brain"></i>
+                    <h4>AI Solutions</h4>
+                    <p>Explore this service &rarr;</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <div class="section-badge" style="margin-bottom:1.4rem;">Ready To Get Started?</div>
+                <h2>Let's Talk About Your<br><span class="gradient-text">Mobile App Development Project.</span></h2>
+                <p>Book a free strategy session — no pressure, no jargon, just a clear plan for what it would take.</p>
+                <div style="display:flex;gap:1.1rem;justify-content:center;flex-wrap:wrap;margin:2rem 0 3rem;">
+                    <a href="contact.html" class="btn btn-primary"><i class="fas fa-calendar"></i> Book Free Consultation</a>
+                    <a href="https://wa.me/923000000000" target="_blank" rel="noopener" class="btn btn-secondary"><i class="fab fa-whatsapp"></i> Chat On WhatsApp</a>
+                </div>
+
+                <footer class="footer">
+        <div class="container">
+            <div class="footer-glass-box">
+                <div class="footer-top-row">
+                    <div class="footer-brand">
+                        <img src="assets/logo.png" alt="WebWiz Solutions" class="logo-img">
+                        <p>Premium software development and digital transformation. We build technology that scales your business globally.</p>
+                    </div>
+                    <div class="footer-cta-box">
+                        <h3>Let's start a project?</h3>
+                        <a href="mailto:info@webwizsolutions.com" class="footer-email">info@webwizsolutions.com</a>
+                    </div>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="link-group"><h5>Company</h5><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="projects.html">Projects</a></div>
+                    <div class="link-group"><h5>Services</h5><a href="service-web.html">Web Development</a><a href="service-mobile.html">Mobile Apps</a><a href="service-saas.html">SaaS Development</a><a href="service-ai.html">AI Solutions</a></div>
+                    <div class="link-group"><h5>Company</h5><a href="contact.html">Contact Us</a><a href="projects.html">Our Work</a><a href="about.html">Our Team</a></div>
+                    <div class="link-group"><h5>Connect</h5><div class="footer-social"><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook-f"></i></a></div></div>
+                </div>
+                <div class="footer-bottom-row">
+                    <p>&copy; 2026 WebWiz Solutions. All rights reserved.</p>
+                    <div class="legal"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
